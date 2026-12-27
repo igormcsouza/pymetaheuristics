@@ -131,5 +131,5 @@ about 10-30 ms.
 - [Worked examples](examples.md): Knapsack and TSP from start to finish.
 - [Extending](extending.md): write your own operator or heuristic.
 - [Reference](reference/index.md): the API, from the docstrings.
-- [Architecture](architecture.md): how the core is put together.
+- [Architecture](ARCHITECTURE.md): how the core is put together.
 - [Release notes](release-notes.md): what changed between versions.

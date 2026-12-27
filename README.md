@@ -73,7 +73,7 @@ covers:
 - [Worked examples](docs/examples.md): Knapsack and TSP.
 - [Extending](docs/extending.md): custom operators and heuristics, plus
   the runnable [examples/](examples/).
-- [Architecture](docs/architecture.md), [benchmarks](docs/benchmarks.md),
+- [Architecture](docs/ARCHITECTURE.md), [benchmarks](docs/benchmarks.md),
   [experiments](docs/experiments.md).
 - [Release notes](docs/release-notes.md): what changed between versions.
 
