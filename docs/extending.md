@@ -120,7 +120,7 @@ assert len(result.history) == result.iterations + 1
 
 For a real algorithm to copy, see `simulated_annealing` in
 `pymetaheuristics/simulated_annealing/annealing.py`. It is about 30 lines
-on top of `run`. [Architecture](architecture.md) explains the contract and
+on top of `run`. [Architecture](ARCHITECTURE.md) explains the contract and
 what belongs to the core versus the algorithm. When you need a loop that
 `run` can't express, write it yourself. The [custom_heuristic.py][heuristic]
 example shows how.

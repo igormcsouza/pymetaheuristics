@@ -1,4 +1,4 @@
-"""Genetic Algorithm: the reference heuristic (see docs/architecture.md).
+"""Genetic Algorithm: the reference heuristic (see docs/ARCHITECTURE.md).
 
 One generation is an explicit pipeline of small steps::
 

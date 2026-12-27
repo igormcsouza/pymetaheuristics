@@ -109,7 +109,7 @@ nav:
       - Simulated Annealing in depth: algorithms/simulated-annealing.md
       - Artificial Bee Colony in depth: algorithms/artificial-bee-colony.md
       - Extending: extending.md
-      - Architecture: architecture.md
+      - Architecture: ARCHITECTURE.md
   - Reference:
       - reference/index.md
       - Core: reference/core.md
